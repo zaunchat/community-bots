@@ -1,5 +1,6 @@
 # Who must approve a change. The last matching line wins.
-# Registry maintainers review submissions; the core team owns workflows and policy.
-*                 @zaunchat/registry-maintainers
-/.github/         @zaunchat/core
-/registry.toml    @zaunchat/core
+# Registry maintainers review submissions; the core maintainers own workflows and policy.
+# One maintainer for now; swap in @zaunchat/registry-maintainers and @zaunchat/core when they exist.
+*                 @abdulrahman1s
+/.github/         @abdulrahman1s
+/registry.toml    @abdulrahman1s
